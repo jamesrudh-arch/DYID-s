@@ -74,3 +74,9 @@ fixtures/         sample CSV for bulk creation
 “Organisation staff card” template (fields `name`, `role`, `staffId`, `validUntil`
 auto-map by header name). It intentionally includes a missing value and a duplicate
 so you can see validation reporting.
+
+## Deployment
+
+Deployed via GitHub Pages (`.github/workflows/deploy.yml`). See
+[`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) for the one-time Pages setup step
+and status log. Public URL: https://jamesrudh-arch.github.io/DYID-s/
